@@ -9,14 +9,15 @@ Repository: [eliaslecomte/indevolt-modbus](https://github.com/eliaslecomte/indev
 
 ## Install
 
-Requires Python 3.12 or newer. From this checkout:
+Requires Python 3.12 or newer. Install from
+[PyPI](https://pypi.org/project/indevolt-modbus/):
 
 ```sh
-pip install .
+pip install indevolt-modbus
 ```
 
-The package is not yet published. The release workflow builds a versioned wheel
-and source archive and publishes them through PyPI Trusted Publishing.
+For a local source checkout, use `pip install .`. Releases are published through
+PyPI Trusted Publishing.
 
 ## Read a device
 
