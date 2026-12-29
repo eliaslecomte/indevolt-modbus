@@ -16,4 +16,7 @@ used by the `homeassistant-indevolt-modbus` integration.
 - Creating a GitHub release publishes to PyPI. Do not create one unless asked;
   tags have no `v` prefix (`RELEASING.md`).
 
+Before finishing work, follow the
+[apply-guidelines skill](.agents/skills/apply-guidelines/SKILL.md).
+
 Read `.agents/skills/update-dependencies/SKILL.md` before updating dependencies.
