@@ -31,9 +31,8 @@ dependency update.
 
 ## Landing
 
-Pushing to `main` runs checks and publishes nothing. A routine update that passes every check can land on
-`main`; anything else goes through a pull request. Never
-create a release or tag: `publish.yml` uploads to PyPI.
+Every update goes through a pull request; never push to `main`. Merging publishes nothing, so a routine
+update can merge once every check passes. Never create a release or tag: `publish.yml` uploads to PyPI.
 
 Commit as `chore(deps): ...`. Look for an open dependency pull request first and reuse it when it fits.
 
